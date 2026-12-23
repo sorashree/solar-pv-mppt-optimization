@@ -65,12 +65,3 @@ The project includes automated checks for:
 - Numerical analysis
 - MPPT control algorithms
 
-## Limitations and Future Work
-
-The supplied dataset is a static I–V curve. The simulation does not validate a physical DC-DC converter or dynamic irradiance response.
-
-Future work:
-- Dynamic irradiance and temperature testing.
-- Simulink converter integration.
-- Embedded controller implementation.
-- Hardware-in-the-loop validation.
