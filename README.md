@@ -1,4 +1,3 @@
-# solar-pv-mppt-optimization
 # Solar PV Maximum Power Point Tracking (MPPT)
 
 A MATLAB-based implementation and comparative evaluation of Perturb & Observe (P&O), Incremental Conductance (INC), and Adaptive Incremental Conductance algorithms under uniform irradiance conditions.
